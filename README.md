@@ -337,6 +337,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Financial data and cryptocurrency information services.
 
+- [EuroDoc Edge (PerysLabs)](https://tools.peryslabs.com/actors) - Remote Streamable HTTP MCP server (`https://tools.peryslabs.com/mcp`) with 51 deterministic EU/UK finance & compliance tools (ISO 20022 CAMT.053/MT940/XRechnung/ZUGFeRD, UK CBAM 2027, EUDR GeoJSON TRACES NT, EU DORA RoI, EU Battery Passport, EU AI Act Art. 50/53, EU TED tenders).
 - <img src="https://docs.octagonagents.com/logo.svg" alt="Octagon Logo" height="14"/> [Octagon](https://github.com/OctagonAI/octagon-mcp-server)<sup><sup>⭐</sup></sup> - Deliver real-time market intelligence with extensive private and public market data.
 - <img src="https://cdn.simpleicons.org/coinmarketcap/FF8C00" height="14"/> [CoinMarket](https://github.com/anjor/coinmarket-mcp-server) - Coinmarket API integration for cryptocurrency data
 - <img src="https://www.chargebee.com/static/resources/brand/favicon.png" height="14"> [Chargebee](https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol)<sup><sup>⭐</sup></sup> - MCP Server that connects AI agents to [Chargebee platform](https://www.chargebee.com).
